@@ -1,0 +1,17 @@
+11:04:15 **** Incremental Build of configuration Debug for project new jai ganesh ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "new jai ganesh.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\hp\Desktop\PS-10 jai ganesh\new jai ganesh\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="new jai ganesh.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: new jai ganesh.elf
+ 
+arm-none-eabi-size  new\ jai\ ganesh.elf 
+arm-none-eabi-objdump -h -S new\ jai\ ganesh.elf  > "new jai ganesh.list"
+   text	   data	    bss	    dec	    hex	filename
+  10356	     12	   1716	  12084	   2f34	new jai ganesh.elf
+Finished building: default.size.stdout
+ 
+Finished building: new jai ganesh.list
+ 
+
+11:04:16 Build Finished. 0 errors, 0 warnings. (took 1s.608ms)
+
